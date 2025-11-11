@@ -1,0 +1,11 @@
+body{
+    background-color: black;
+    color: aliceblue;
+}
+table,td{
+    border: 2px solid cornsilk;
+    border-collapse: collapse;
+}
+td{
+    padding: 15px;}
+    
